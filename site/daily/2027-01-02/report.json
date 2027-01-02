@@ -1,0 +1,152 @@
+{
+  "generated_at": "2027-01-02T14:52:52+08:00",
+  "reference_date": "2027-01-02",
+  "window_start": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "papers": [
+    {
+      "type": "paper",
+      "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
+      "venue": "arXiv cs.RO",
+      "published": "2026-12-31",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.51062v1",
+      "abstract": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures. Local reinforcement learning-based whole-body controllers track the resulting commands. Experiments on two Unitree G1 humanoids demonstrate undisturbed payload tracking with mean horizontal errors below 2.5 cm, recovery from strong pushes, and transportation over, under, and around obstacles without a path planner. The NMPC achieves a success rate of 75% over 20 random obstacle layouts in simulation, compared with 10% for a one-step CBF-based quadratic program, with an 89% reduction in average RMS payload position error. Simulation ablation studies show the role of the main CBF types and demonstrate robustness to unmodeled payloads of up to 8 kg and command delays of up to 200 ms. The formulation also extends to three humanoids in simulation.",
+      "pdf_url": "https://arxiv.org/pdf/2612.51062v1",
+      "oa_url": "https://arxiv.org/pdf/2612.51062v1",
+      "source_homepage": "https://arxiv.org/list/cs.RO/recent",
+      "keyword_hits": [
+        "manipulation",
+        "humanoid",
+        "grasp",
+        "control"
+      ],
+      "relevance_score": 9,
+      "cited_by_count": null,
+      "primary_topic": "",
+      "concepts": [],
+      "oa_status": "",
+      "direction": "机械臂操控",
+      "focus": "人形/足式运动控制",
+      "method_tags": [
+        "强化学习",
+        "约束建模",
+        "检索增强",
+        "MPC"
+      ],
+      "overview_sentence": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands.",
+      "note": {
+        "summary_cn": "这篇论文关注人形/足式运动控制，方法路线偏向强化学习、约束建模、检索增强、MPC。",
+        "overview": "主旨上，这篇论文主要落在“机械臂操控”方向，更具体地说是在处理人形/足式运动控制。",
+        "method": "方法上，这篇工作更接近强化学习、约束建模、检索增强、MPC路线，但公开摘要没有把实现细节展开到可直接复现的程度。",
+        "theory": "公开摘要没有展开完整公式，但可以确认作者的理论抓手主要围绕约束建模、动力学/几何结构、策略或控制律。",
+        "experiment": "含仿真实验；做了消融或分析实验。",
+        "result": "结果层面，摘要声称方法在指标或任务完成度上有明显提升。",
+        "application": "更偏向抓取、装配、接触丰富操作和机械臂精细执行。",
+        "reading": "建议先看小文中的主旨、方法和实验，再决定是否进入原文或 PDF。",
+        "access": "已找到合法开放 PDF，可直接从详情页跳转。"
+      },
+      "slug": "paper-01-carrympc-cbf-based-nonlinear-mpc-for-cooperative-humanoid-loco-manipulat",
+      "detail_relpath": "daily/2027-01-02/papers/paper-01-carrympc-cbf-based-nonlinear-mpc-for-cooperative-humanoid-loco-manipulat.html"
+    },
+    {
+      "type": "paper",
+      "title": "A Centroidal Momentum Rate Change Observer for Enhanced Robustness in Locomotion Control",
+      "venue": "IEEE Robotics and Automation Letters",
+      "published": "2027-02",
+      "doi": "10.1109/lra.2026.3761218",
+      "url": "https://doi.org/10.1109/lra.2026.3761218",
+      "abstract": "This paper introduces the Centroidal Momentum Rate Change Observer (CMROb), a novel observer framework designed to enhance the robustness of locomotion controllers in real time. Leveraging the principle of centroidal dynamics, CMROb continuously estimates and compensates for the lumped centroidal wrench acting on the composite center of mass, and the resulting tracking-error dynamics are shown to be locally inputto- state stable. To evaluate its effectiveness, we performed extensive simulation studies and hardware experiments with a custombuilt 48.6 kg quadruped robot. The simulation scenarios included dynamic trot-walking on flat, slippery, and uneven inclined terrains under impulsive and sinusoidal external disturbances. The hardware experiments involved forward and lateral dynamic trot-walking, spot trot-walking under external pushes, as well as forward walking with an unbalanced 5 kg payload. Across these trials, CMROb improved disturbance rejection compared to momentum-based and observer-free approaches nearly in all evaluated metrics, enabling stable locomotion under diverse and challenging conditions. These findings highlight the potential of CMROb as a generalizable component for robust locomotion.",
+      "source_homepage": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369",
+      "keyword_hits": [
+        "locomotion",
+        "control"
+      ],
+      "relevance_score": 3,
+      "cited_by_count": 0,
+      "primary_topic": "Robotic Locomotion and Control",
+      "concepts": [
+        "Control theory (sociology)",
+        "Robustness (evolution)",
+        "Observer (physics)",
+        "Computer science",
+        "Control system",
+        "Mathematics"
+      ],
+      "oa_url": "https://doi.org/10.1109/lra.2026.3761218",
+      "pdf_url": "",
+      "oa_status": "closed",
+      "direction": "足式与人形运动",
+      "focus": "足式与人形运动",
+      "method_tags": [
+        "检索增强"
+      ],
+      "overview_sentence": "This paper introduces the Centroidal Momentum Rate Change Observer (CMROb), a novel observer framework designed to enhance the robustness of locomotion controllers in real time.",
+      "note": {
+        "summary_cn": "这篇论文关注足式与人形运动，方法路线偏向检索增强。",
+        "overview": "主旨上，这篇论文主要落在“足式与人形运动”方向，更具体地说是在处理足式与人形运动。",
+        "method": "方法上，这篇工作更接近检索增强路线，但公开摘要没有把实现细节展开到可直接复现的程度。",
+        "theory": "公开摘要没有展开完整公式，但可以确认作者的理论抓手主要围绕动力学/几何结构、策略或控制律、状态表征或世界模型。",
+        "experiment": "包含真实机器人或真实环境验证；含仿真实验。",
+        "result": "结果层面，摘要声称方法在指标或任务完成度上有明显提升。",
+        "application": "更适合步态生成、平衡恢复、动态控制和抗扰运动。",
+        "reading": "建议先看小文中的主旨、方法和实验，再决定是否进入原文或 PDF。",
+        "access": "已找到合法开放获取入口，手机可直接阅读。"
+      },
+      "slug": "paper-02-a-centroidal-momentum-rate-change-observer-for-enhanced-robustness-in-lo",
+      "detail_relpath": "daily/2027-01-02/papers/paper-02-a-centroidal-momentum-rate-change-observer-for-enhanced-robustness-in-lo.html"
+    },
+    {
+      "type": "paper",
+      "title": "Affordance2Action: Task-Conditioned Scene-Level Affordance Grounding for Real-Time Manipulation",
+      "venue": "IEEE Robotics and Automation Letters",
+      "published": "2027-02",
+      "doi": "10.1109/lra.2026.3764850",
+      "url": "https://doi.org/10.1109/lra.2026.3764850",
+      "abstract": "Task-conditioned manipulation grounds instructions in functional parts rather than object categories. Grounding is scene-dependent and often one-to-many: tasks can target different parts of an object or multiple valid regions. Existing benchmarks typically emphasize grasping, object-level affordances, synthetic scenes, or one-to-one instruction-region correspondence. We present Affordance2Action (A2A), a benchmark-centered framework for scene-level, task-conditioned part grounding. A2A-Bench captures single- and multi-region correspondences in everyday multi-object scenes. Its agent-assisted annotation pipeline, A2A-AffordGen, combines language-model filtering, interactive part segmentation, instance-level mask-out refinement, task-reasoning instruction generation, and human verification. The resulting supervision supports real-time grounding and affordance-conditioned manipulation. Experiments demonstrate A2A's effectiveness from scalable affordance annotation to real-time grounding and robotic manipulation, improving localization accuracy and downstream policy success.",
+      "source_homepage": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369",
+      "keyword_hits": [
+        "manipulation"
+      ],
+      "relevance_score": 3,
+      "cited_by_count": 6,
+      "primary_topic": "Robot Manipulation and Learning",
+      "concepts": [
+        "Affordance",
+        "Computer science",
+        "Ambiguity",
+        "Focus (optics)",
+        "Object (grammar)",
+        "Construct (python library)"
+      ],
+      "oa_url": "https://arxiv.org/pdf/2606.04172",
+      "pdf_url": "https://arxiv.org/pdf/2606.04172",
+      "oa_status": "green",
+      "direction": "机械臂操控",
+      "focus": "高层任务理解与技能编排",
+      "method_tags": [],
+      "overview_sentence": "Task-conditioned manipulation grounds instructions in functional parts rather than object categories.",
+      "note": {
+        "summary_cn": "这篇论文关注高层任务理解与技能编排，方法路线偏向机械臂操控。",
+        "overview": "主旨上，这篇论文主要落在“机械臂操控”方向，更具体地说是在处理高层任务理解与技能编排。",
+        "method": "方法上，这篇工作更接近问题建模 + 感知/控制联合设计路线，但公开摘要没有把实现细节展开到可直接复现的程度。",
+        "theory": "公开摘要没有展开完整公式，但可以确认作者的理论抓手主要围绕策略或控制律。",
+        "experiment": "在公开基准或数据集上评估。",
+        "result": "结果层面，摘要声称方法在指标或任务完成度上有明显提升。",
+        "application": "更偏向抓取、装配、接触丰富操作和机械臂精细执行。",
+        "reading": "建议先看小文中的主旨、方法和实验，再决定是否进入原文或 PDF。",
+        "access": "已找到合法开放 PDF，可直接从详情页跳转。"
+      },
+      "slug": "paper-03-affordance2action-task-conditioned-scene-level-affordance-grounding-for",
+      "detail_relpath": "daily/2027-01-02/papers/paper-03-affordance2action-task-conditioned-scene-level-affordance-grounding-for.html"
+    }
+  ],
+  "repos": [],
+  "errors": [
+    {
+      "source": "GitHub Search",
+      "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=robotics+humanoid+locomotion+pushed%3A%3E%3D2026-01-02+archived%3Afalse+fork%3Afalse&sort=stars&order=desc&per_page=5"
+    }
+  ],
+  "daily_relpath": "daily/2027-01-02/index.html"
+}
